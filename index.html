@@ -35,7 +35,7 @@ body{
   font-size:17px;
   line-height:1.65;
   -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
+  overflow-x:clip;
 }
 ::selection{background:var(--accent);color:#fff}
 img{max-width:100%;display:block}
@@ -518,11 +518,20 @@ const links = document.getElementById('navLinks');
 burger.addEventListener('click', () => links.classList.toggle('open'));
 links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
 
-// Scroll reveal
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-}, { threshold: 0.12 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+// Scroll reveal (scroll-listener based: reliable across scroll-container quirks)
+const revealEls = [...document.querySelectorAll('.reveal')];
+function revealCheck(){
+  const vh = window.innerHeight;
+  revealEls.forEach(el => {
+    if (el.classList.contains('in')) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < vh * 0.92 && r.bottom > 0) el.classList.add('in');
+  });
+}
+document.addEventListener('scroll', revealCheck, { passive: true, capture: true });
+window.addEventListener('resize', revealCheck);
+window.addEventListener('load', revealCheck);
+revealCheck();
 </script>
 </body>
 </html>
