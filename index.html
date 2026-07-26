@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viktor Vasilev - International Business · Business Development</title>
+<meta name="description" content="Portfolio of Viktor Vasilev - International Business graduate (Hanze UAS, Groningen) focused on business development: market entry strategy, feasibility studies, and research that turns into revenue.">
+<meta property="og:title" content="Viktor Vasilev - Business Development Portfolio">
+<meta property="og:description" content="Market entry strategy for real clients, investor-ready feasibility studies, and research that turns into revenue.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231F3DFF'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E0F12;
+  --ink-soft:#43464D;
+  --paper:#F7F6F2;
+  --paper-deep:#EFEDE6;
+  --accent:#1F3DFF;
+  --accent-ink:#1730CC;
+  --line:rgba(14,15,18,.12);
+  --radius:18px;
+  --font-display:"Space Grotesk",sans-serif;
+  --font-serif:"Instrument Serif",serif;
+  --font-body:"Inter",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:17px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+::selection{background:var(--accent);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* ---------- Utility ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.eyebrow{
+  font-family:var(--font-display);
+  font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+  font-weight:600;color:var(--accent);
+  display:flex;align-items:center;gap:12px;
+}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--accent);display:inline-block}
+.section{padding:clamp(72px,10vw,130px) 0}
+.section-head{display:flex;align-items:baseline;gap:22px;margin-bottom:clamp(36px,5vw,64px)}
+.section-num{
+  font-family:var(--font-serif);font-style:italic;
+  font-size:clamp(20px,2.4vw,28px);color:var(--accent);
+}
+h2{
+  font-family:var(--font-display);
+  font-size:clamp(34px,5.4vw,60px);
+  line-height:1.04;letter-spacing:-.02em;font-weight:700;
+}
+h2 .serif{font-family:var(--font-serif);font-style:italic;font-weight:400;letter-spacing:0}
+
+/* ---------- Reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .marquee-track{animation:none !important}
+}
+
+/* ---------- Nav ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:rgba(247,246,242,.8);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{
+  font-family:var(--font-display);font-weight:700;font-size:18px;
+  text-decoration:none;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;
+  display:grid;place-items:center;font-size:15px;
+}
+.nav-links{display:flex;align-items:center;gap:30px;list-style:none}
+.nav-links a{
+  text-decoration:none;font-size:14.5px;font-weight:500;color:var(--ink-soft);
+  transition:color .2s;
+}
+.nav-links a:hover{color:var(--accent)}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--font-display);font-weight:600;font-size:15px;
+  padding:13px 26px;border-radius:100px;text-decoration:none;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s;
+  border:none;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 20px rgba(31,61,255,.28)}
+.btn-primary:hover{background:var(--accent-ink);transform:translateY(-2px);box-shadow:0 10px 26px rgba(31,61,255,.34)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px)}
+.nav .btn{padding:10px 20px;font-size:14px}
+.burger{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.3s}
+
+/* ---------- Hero ---------- */
+.hero{padding:calc(68px + clamp(56px,9vw,110px)) 0 clamp(56px,8vw,96px)}
+.hero-eyebrow{margin-bottom:26px}
+h1{
+  font-family:var(--font-display);
+  font-size:clamp(44px,8.2vw,104px);
+  line-height:.99;letter-spacing:-.03em;font-weight:700;
+  max-width:16ch;
+}
+h1 .serif{
+  font-family:var(--font-serif);font-style:italic;font-weight:400;
+  color:var(--accent);letter-spacing:-.01em;
+}
+.hero-sub{
+  margin-top:30px;max-width:56ch;font-size:clamp(16px,1.6vw,19px);color:var(--ink-soft);
+}
+.hero-sub strong{color:var(--ink);font-weight:600}
+.hero-cta{margin-top:40px;display:flex;gap:16px;flex-wrap:wrap}
+.hero-meta{
+  margin-top:clamp(48px,6vw,72px);display:flex;gap:clamp(28px,5vw,64px);flex-wrap:wrap;
+  border-top:1px solid var(--line);padding-top:28px;
+}
+.meta-item .n{
+  font-family:var(--font-display);font-weight:700;font-size:clamp(22px,2.6vw,30px);
+  letter-spacing:-.02em;
+}
+.meta-item .l{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-top:2px}
+
+/* ---------- Marquee ---------- */
+.marquee{
+  background:var(--ink);color:var(--paper);overflow:hidden;
+  padding:16px 0;transform:rotate(-1.2deg) scale(1.02);
+}
+.marquee-track{
+  display:flex;gap:0;width:max-content;
+  animation:scroll 30s linear infinite;
+}
+.marquee span{
+  font-family:var(--font-display);font-weight:600;font-size:15px;
+  letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;
+  padding:0 18px;display:flex;align-items:center;gap:36px;
+}
+.marquee .dot{color:var(--accent);font-size:18px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,90px);align-items:start}
+.about-text p{margin-bottom:20px;color:var(--ink-soft);font-size:clamp(16px,1.5vw,18px)}
+.about-text p strong{color:var(--ink);font-weight:600}
+.quote-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(28px,3.4vw,44px);position:relative;
+  box-shadow:0 20px 50px rgba(14,15,18,.07);
+}
+.quote-card::before{
+  content:"“";font-family:var(--font-serif);font-size:110px;line-height:1;
+  color:var(--accent);position:absolute;top:-14px;left:24px;
+}
+.quote-card blockquote{
+  font-family:var(--font-serif);font-style:italic;
+  font-size:clamp(19px,2vw,23px);line-height:1.5;margin-top:26px;
+}
+.quote-card cite{
+  display:block;margin-top:22px;font-style:normal;font-size:14px;color:var(--ink-soft);
+  font-family:var(--font-body);
+}
+.quote-card cite b{color:var(--ink)}
+.motto{
+  margin-top:clamp(60px,8vw,100px);text-align:center;
+}
+.motto p{
+  font-family:var(--font-display);font-weight:700;
+  font-size:clamp(24px,4vw,44px);letter-spacing:-.02em;line-height:1.15;
+  max-width:22ch;margin:0 auto;
+}
+.motto .serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent)}
+
+/* ---------- Projects ---------- */
+#projects{background:var(--paper-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature{
+  display:grid;grid-template-columns:64px 1fr;gap:clamp(18px,3vw,40px);
+  padding:clamp(30px,4vw,48px) 0;border-top:1px solid var(--line);
+}
+.feature:last-of-type{border-bottom:1px solid var(--line)}
+.feature-num{
+  font-family:var(--font-serif);font-style:italic;font-size:clamp(22px,2.6vw,30px);
+  color:var(--accent);padding-top:6px;
+}
+.feature h3{
+  font-family:var(--font-display);font-weight:700;
+  font-size:clamp(24px,3.2vw,36px);letter-spacing:-.02em;line-height:1.1;
+}
+.feature .hook{
+  font-family:var(--font-serif);font-style:italic;font-size:clamp(17px,1.8vw,21px);
+  color:var(--accent-ink);margin-top:8px;
+}
+.feature p.body{margin-top:14px;color:var(--ink-soft);max-width:72ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{
+  font-family:var(--font-display);font-size:12.5px;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;padding:7px 14px;border-radius:100px;
+  border:1px solid var(--ink);color:var(--ink);
+}
+.tag.blue{border-color:var(--accent);color:var(--accent)}
+.docs{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.doc-link{
+  font-family:var(--font-display);font-size:13px;font-weight:600;
+  display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:100px;
+  border:1.5px solid var(--accent);color:var(--accent-ink);background:#fff;
+  text-decoration:none;transition:background .2s,color .2s,transform .2s;
+}
+.doc-link::before{content:"📄";font-size:13px}
+.doc-link::after{content:"↗";font-size:12px}
+.doc-link:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+.doc-link.sm{font-size:11.5px;padding:6px 12px}
+.doc-link.sm::before{content:none}
+.card .docs{margin-top:auto;padding-top:12px}
+.grid-title{
+  font-family:var(--font-display);font-weight:700;font-size:clamp(20px,2.4vw,26px);
+  margin:clamp(48px,6vw,72px) 0 26px;letter-spacing:-.01em;
+}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;gap:10px;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(14,15,18,.09)}
+.card h4{font-family:var(--font-display);font-weight:600;font-size:18px;letter-spacing:-.01em}
+.card p{font-size:14.5px;color:var(--ink-soft);line-height:1.6}
+.card .k{
+  font-family:var(--font-display);font-size:11.5px;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--accent);
+}
+
+/* ---------- Skills ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.skill{
+  border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,3vw,36px);
+  background:#fff;position:relative;overflow:hidden;
+}
+.skill::after{
+  content:"";position:absolute;inset:auto auto 0 0;height:4px;width:0;
+  background:var(--accent);transition:width .45s ease;
+}
+.skill:hover::after{width:100%}
+.skill h3{
+  font-family:var(--font-display);font-weight:700;font-size:clamp(19px,2vw,23px);
+  letter-spacing:-.01em;margin-bottom:6px;display:flex;align-items:baseline;gap:10px;
+}
+.skill h3 .idx{font-family:var(--font-serif);font-style:italic;font-size:.85em;color:var(--accent)}
+.skill p{font-size:15px;color:var(--ink-soft);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{
+  font-size:12.5px;font-weight:500;padding:6px 12px;border-radius:100px;
+  background:var(--paper-deep);color:var(--ink);
+}
+
+/* ---------- Contact ---------- */
+#contact{background:var(--ink);color:var(--paper)}
+#contact .eyebrow{color:#8FA0FF}
+#contact .eyebrow::before{background:#8FA0FF}
+#contact h2{color:#fff}
+#contact h2 .serif{color:#8FA0FF}
+.contact-sub{max-width:52ch;color:rgba(247,246,242,.75);margin-top:20px;font-size:clamp(16px,1.6vw,18px)}
+.contact-cta{margin-top:38px;display:flex;gap:16px;flex-wrap:wrap}
+#contact .btn-ghost{border-color:rgba(247,246,242,.5);color:var(--paper)}
+#contact .btn-ghost:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.contact-mail{
+  margin-top:34px;font-family:var(--font-display);
+  font-size:clamp(18px,2.6vw,26px);font-weight:600;letter-spacing:-.01em;
+}
+.contact-mail a{color:#8FA0FF;text-decoration:none;border-bottom:2px solid rgba(143,160,255,.35);transition:border-color .2s}
+.contact-mail a:hover{border-color:#8FA0FF}
+
+/* ---------- Footer ---------- */
+footer{background:var(--ink);color:rgba(247,246,242,.55);border-top:1px solid rgba(247,246,242,.12)}
+.foot{display:flex;justify-content:space-between;align-items:center;padding:26px 0;font-size:13.5px;flex-wrap:wrap;gap:10px}
+.foot a{color:rgba(247,246,242,.75);text-decoration:none}
+.foot a:hover{color:#8FA0FF}
+
+/* ---------- Responsive ---------- */
+@media(max-width:900px){
+  .about-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .skills-grid{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  .nav-links{
+    display:none;position:absolute;top:68px;left:0;right:0;
+    background:var(--paper);flex-direction:column;padding:24px;gap:20px;
+    border-bottom:1px solid var(--line);
+  }
+  .nav-links.open{display:flex}
+  .burger{display:block}
+  .cards{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr;gap:6px}
+  .hero-meta{gap:24px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="logo-mark">V</span>Viktor Vasilev</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a class="btn btn-primary" href="#contact">Get in touch</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow hero-eyebrow reveal">International Business · Hanze UAS, Groningen</p>
+      <h1 class="reveal">They say business is a game.<br>I came to <span class="serif">learn the rules.</span></h1>
+      <p class="hero-sub reveal">I'm Viktor - an International Business graduate aiming at <strong>business development</strong>. My track record: market-entry strategy for a real client, investor-ready feasibility studies, and research that turns into revenue - built in multicultural teams, delivered under deadline.</p>
+      <div class="hero-cta reveal">
+        <a class="btn btn-primary" href="#projects">See the work</a>
+        <a class="btn btn-ghost" href="#about">Who is Viktor?</a>
+      </div>
+      <div class="hero-meta reveal">
+        <div class="meta-item"><div class="n">11</div><div class="l">Projects delivered</div></div>
+        <div class="meta-item"><div class="n">1</div><div class="l">Real client advised</div></div>
+        <div class="meta-item"><div class="n">C1</div><div class="l">English proficiency</div></div>
+        <div class="meta-item"><div class="n">2</div><div class="l">Countries, one mindset</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Market Entry <b class="dot">✦</b> Negotiation <b class="dot">✦</b> Feasibility Studies <b class="dot">✦</b> Financial Analysis <b class="dot">✦</b> Consumer Research <b class="dot">✦</b> Intercultural Teams <b class="dot">✦</b> Design Thinking <b class="dot">✦</b></span>
+      <span>Market Entry <b class="dot">✦</b> Negotiation <b class="dot">✦</b> Feasibility Studies <b class="dot">✦</b> Financial Analysis <b class="dot">✦</b> Consumer Research <b class="dot">✦</b> Intercultural Teams <b class="dot">✦</b> Design Thinking <b class="dot">✦</b></span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">01</span>
+        <h2>Is Viktor <span class="serif">a victor?</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I left Bulgaria for the Netherlands with one goal: to learn the rules of the game called business. At <strong>Hanze University of Applied Sciences</strong> in Groningen, I studied International Business - broad by design, sharpened by projects with real companies, real investor questions, and teammates from all over the world.</p>
+          <p>Along the way I added a minor in <strong>Global Health</strong>, which taught me something no framework could: culture decides how people buy, work, and trust. That lens shapes how I approach every market - and every conversation.</p>
+          <p>What's next? I don't have an exact answer, and I'm glad about that. What I do know: I keep putting myself on the edge and building the bridge to the other side. <strong>For others, by me.</strong></p>
+        </div>
+        <div class="quote-card reveal">
+          <blockquote>Determined, persistently pursuing set goals, doesn't give up. Finishes started endeavors. Honest, keeps his word. Skilled in handling stressful and demanding situations… making appropriate assessments, and being supportive, positive, and optimistic.</blockquote>
+          <cite>- <b>Toni, my twin sister</b>, on a scrap of paper I still keep.<br>My grandpa taught me never to describe myself - let others do it.</cite>
+        </div>
+      </div>
+      <div class="motto reveal">
+        <p>Determination beats talent <span class="serif">when talent doesn't show up.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">02</span>
+        <h2>Work that <span class="serif">opens doors.</span></h2>
+      </div>
+
+      <article class="feature reveal">
+        <div class="feature-num">№1</div>
+        <div>
+          <h3>Market Entry Strategy - Real-Client Consulting</h3>
+          <p class="hook">The closest thing to the job itself: a real company, a real challenge, real stakes.</p>
+          <p class="body">Acted as a consultant to an actual company on entering a foreign market with an existing product. Ran the full analysis - DESTEP, Porter's Five Forces, competitive and positioning analysis, BCG review, market demand estimation - conducted and analyzed stakeholder interviews, and delivered a Conclusion &amp; Recommendations report complete with financial statements and legal considerations.</p>
+          <div class="tags"><span class="tag blue">Consulting</span><span class="tag">Strategy</span><span class="tag">Client Advisory</span></div>
+          <div class="docs">
+            <a class="doc-link" href="https://drive.google.com/file/d/1vbv6pI7P3r_mwNMAxyc9RqIU95kFHRTB/view" target="_blank" rel="noopener">Conclusion &amp; Recommendations Report</a>
+            <a class="doc-link" href="https://drive.google.com/file/d/1Bf_36_4ARNPDLcCRFuGGmh_MQSZ5nt2H/view" target="_blank" rel="noopener">Market Entry Strategy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature reveal">
+        <div class="feature-num">№2</div>
+        <div>
+          <h3>External Business Scan - “EcoUrban”</h3>
+          <p class="hook">A feasibility case built to convince investors, not professors.</p>
+          <p class="body">Assessed the attractiveness of a national market for a consumer good and pitched its feasibility to potential investors. Built the income statement, statement of retained earnings, and balance sheet; ran a consumer survey; layered PESTLE, market, consumer, and financial analysis into concrete marketing-mix and investment recommendations.</p>
+          <div class="tags"><span class="tag blue">Feasibility</span><span class="tag">Finance</span><span class="tag">Investor Pitch</span></div>
+          <div class="docs">
+            <a class="doc-link" href="https://drive.google.com/file/d/1QUAnybkfPMSQcS6Cu5gpqSwiNsq_s3nd/view" target="_blank" rel="noopener">EcoUrban - Full Report</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature reveal">
+        <div class="feature-num">№3</div>
+        <div>
+          <h3>Solmade - Start-up Viability in Energy</h3>
+          <p class="hook">Could this start-up actually stand? We stress-tested the idea from every angle.</p>
+          <p class="body">With an international team, evaluated the viability and desirability of an energy start-up proposal across managerial accounting, HR, operations, and research. Personally owned costing and the financial narrative, mapped primary and supporting business processes and the flows of goods, information, and money, and ran the qualitative research. Delivered as a report, poster, and live pitch.</p>
+          <div class="tags"><span class="tag blue">Entrepreneurship</span><span class="tag">Operations</span><span class="tag">Pitching</span></div>
+          <div class="docs">
+            <a class="doc-link" href="https://drive.google.com/file/d/1A3ibLf8GkulDDfTyyrAoh0PT8Dku8uFF/view" target="_blank" rel="noopener">Project Report</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature reveal">
+        <div class="feature-num">№4</div>
+        <div>
+          <h3>Financial Analysis - Multinational Enterprise</h3>
+          <p class="hook">Numbers only matter if you can tell the story behind them.</p>
+          <p class="body">Full ratio-based performance analysis of a multinational automotive group: capital structure, bonds and equity, plus a logistics-side plan to improve the cash conversion cycle. Closed with KPI recommendations for measuring future performance - the kind of commercial numeracy that makes a deal credible.</p>
+          <div class="tags"><span class="tag blue">Finance</span><span class="tag">KPIs</span><span class="tag">Analysis</span></div>
+          <div class="docs">
+            <a class="doc-link" href="https://drive.google.com/file/d/13qSLWSs_7zTDSds8gzJLIVoFXnj1QTtP/view" target="_blank" rel="noopener">Financial Analysis Report</a>
+          </div>
+        </div>
+      </article>
+
+      <h3 class="grid-title reveal">More of the toolkit</h3>
+      <div class="cards">
+        <div class="card reveal"><span class="k">Research</span><h4>Business Research</h4><p>Purchase-price &amp; purchase-intention study; designed a quantitative questionnaire to shape a 4P marketing mix; semi-structured interviews, methodology, findings, recommendations.</p><div class="docs"><a class="doc-link sm" href="https://drive.google.com/file/d/1y2ucyPdxCEYvCyiyTXZLlrPD_HcPSlts/view" target="_blank" rel="noopener">Purchase Intention Study</a><a class="doc-link sm" href="https://drive.google.com/file/d/1b8C-IT76xeORlwceYjpWBKzW4X32D5tF/view" target="_blank" rel="noopener">Quantitative Research</a></div></div>
+        <div class="card reveal"><span class="k">People</span><h4>Talent Management</h4><p>Staffed a new production site end-to-end: job analysis, people &amp; culture plan, selection tools, interview design, onboarding, appraisal and retention - grounded in labour law and ethics.</p><div class="docs"><a class="doc-link sm" href="https://drive.google.com/file/d/1sWNLNitCedzK1gKz2hSB-QhGuwZVCHwc/view" target="_blank" rel="noopener">T.ENTS &amp; CO Report</a></div></div>
+        <div class="card reveal"><span class="k">Product</span><h4>Product Development &amp; Design</h4><p>Co-created “Bee Yourself,” an educational board game tackling gaps in sexual education in Dutch schools, via design thinking. Personally designed every component of the game.</p><div class="docs"><a class="doc-link sm" href="https://drive.google.com/file/d/1NK_uMiOQAoX4dpUjIhZSnPobqro6l2kA/view" target="_blank" rel="noopener">Bee Yourself Report</a></div></div>
+        <div class="card reveal"><span class="k">Culture</span><h4>Intercultural Competence</h4><p>Built a personal cultural profile, ran a CAGE analysis of Spain and devised culture-shock prevention strategies. Praised for an original cultural take on fast fashion's environmental impact.</p><div class="docs"><a class="doc-link sm" href="https://drive.google.com/file/d/1AoafGX6JwZna7EellieAuKX5OHSWsmfa/view" target="_blank" rel="noopener">Cultural Profile</a><a class="doc-link sm" href="https://drive.google.com/file/d/1uvpsX14is8RAQQlnaAj3aQK8fBPQHlMr/view" target="_blank" rel="noopener">Fast Fashion</a><a class="doc-link sm" href="https://drive.google.com/file/d/1YCKBhOItMGP-CPy0K-kqxbUP99rUFLfw/view" target="_blank" rel="noopener">Learning Plan</a><a class="doc-link sm" href="https://drive.google.com/file/d/18cYIKmYnhYNxysEq5lBPWTGpRlfzucjk/view" target="_blank" rel="noopener">Interview Analysis</a></div></div>
+        <div class="card reveal"><span class="k">Communication</span><h4>Business Communication</h4><p>C1-level professional writing, negotiation training, and presentations for diverse audiences - including a self-scrutiny report critically analysing and improving my own writing.</p><div class="docs"><a class="doc-link sm" href="https://drive.google.com/file/d/1XW5niH9ogbviS51z547vzoQM-IxD5yFb/view" target="_blank" rel="noopener">Self-Scrutiny Report</a></div></div>
+        <div class="card reveal"><span class="k">Global Health</span><h4>Culture &amp; Health</h4><p>Third-year minor exploring how culture shapes health behaviour; produced a digital-storytelling short film revealing a personal intercultural insight.</p></div>
+        <div class="card reveal"><span class="k">Growth</span><h4>Professional Skills</h4><p>Four dedicated modules: initiative &amp; self-direction, flexibility &amp; adaptability, leadership &amp; responsibility, productivity &amp; accountability.</p><div class="docs"><a class="doc-link sm" href="https://drive.google.com/file/d/1ETnEn6QI_4ouga-tLQRMH9djY0cZn8fV/view" target="_blank" rel="noopener">Initiative</a><a class="doc-link sm" href="https://drive.google.com/file/d/1uPTWz1RMnK0YoDEPt08mQs6N4xFucf-A/view" target="_blank" rel="noopener">Adaptability</a><a class="doc-link sm" href="https://drive.google.com/file/d/1Kgwwg3Y-E--umxdaDK6AX59dLj9qCCVI/view" target="_blank" rel="noopener">Leadership</a><a class="doc-link sm" href="https://drive.google.com/file/d/1jCRGPBqctELrpTXYgsGaq4JcE4-dSBaj/view" target="_blank" rel="noopener">Accountability</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">03</span>
+        <h2>What I bring <span class="serif">to the table.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill reveal">
+          <h3><span class="idx">a.</span>Commercial Strategy</h3>
+          <p>Finding the way into a market - and the argument that wins it.</p>
+          <div class="chips"><span class="chip">Market entry</span><span class="chip">Feasibility studies</span><span class="chip">Competitive analysis</span><span class="chip">DESTEP / PESTLE</span><span class="chip">Porter's Five Forces</span><span class="chip">BCG matrix</span><span class="chip">Marketing mix</span><span class="chip">Demand estimation</span></div>
+        </div>
+        <div class="skill reveal">
+          <h3><span class="idx">b.</span>Financial Literacy</h3>
+          <p>Commercial conversations backed by numbers that hold up.</p>
+          <div class="chips"><span class="chip">Ratio analysis</span><span class="chip">Financial statements</span><span class="chip">Costing</span><span class="chip">Capital structure</span><span class="chip">Cash conversion cycle</span><span class="chip">KPI design</span></div>
+        </div>
+        <div class="skill reveal">
+          <h3><span class="idx">c.</span>Research &amp; Insight</h3>
+          <p>Listening before selling: evidence first, opinion second.</p>
+          <div class="chips"><span class="chip">Qualitative interviews</span><span class="chip">Quantitative surveys</span><span class="chip">Research design</span><span class="chip">Conceptual frameworks</span><span class="chip">Consumer analysis</span><span class="chip">Reporting</span></div>
+        </div>
+        <div class="skill reveal">
+          <h3><span class="idx">d.</span>People &amp; Communication</h3>
+          <p>Deals happen between people. Culture is the terrain.</p>
+          <div class="chips"><span class="chip">Negotiation</span><span class="chip">Presentations (C1 English)</span><span class="chip">Intercultural collaboration</span><span class="chip">Talent management</span><span class="chip">Bulgarian (native)</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num" style="color:#8FA0FF">04</span>
+        <h2>Let's talk <span class="serif">business.</span></h2>
+      </div>
+      <p class="contact-sub reveal">I'm looking for a business development role where preparation, curiosity, and follow-through count. If that sounds like your team, the first move is yours - I'll handle the follow-up.</p>
+      <div class="contact-cta reveal">
+        <a class="btn btn-primary" href="mailto:viktorovasilev@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/viktor--vasilev/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <p class="contact-mail reveal"><a href="mailto:viktorovasilev@gmail.com">viktorovasilev@gmail.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Viktor Vasilev</span>
+    <span><a href="https://www.linkedin.com/in/viktor--vasilev/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:viktorovasilev@gmail.com">Email</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Mobile nav
+const burger = document.getElementById('burger');
+const links = document.getElementById('navLinks');
+burger.addEventListener('click', () => links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+// Scroll reveal
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
