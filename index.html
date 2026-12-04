@@ -356,7 +356,10 @@ p{text-wrap:pretty}
 .story .story-shows{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line-strong);color:var(--ink);font-weight:600;font-size:14.5px}
 .talk{margin-top:20px;font-size:15.5px;color:var(--ink-2)}
 .talk span{font-weight:650;color:var(--ink);margin-right:6px}
-@media (max-width:1020px){.stories{grid-template-columns:1fr}}
+.offclock-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr);gap:clamp(20px,3vw,32px);align-items:start;margin-top:24px}
+.offclock-photo{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:var(--r-l);display:block;position:sticky;top:calc(var(--header-h) + 20px)}
+.offclock-grid .stories{grid-template-columns:1fr;margin-top:0}
+@media (max-width:1020px){.stories{grid-template-columns:1fr}.offclock-grid{grid-template-columns:1fr}.offclock-photo{position:static;max-width:380px}}
 /* ---------- Contact ---------- */
 .contact{background:var(--night);color:#fff}
 .contact h2{color:#fff}
@@ -716,6 +719,9 @@ p{text-wrap:pretty}
       <div class="offclock">
         <h3>Off the clock</h3>
         <p class="offclock-intro">I believe cultural fit matters as much as skills. A team with high standards, where people push each other and look out for each other, gets the best out of me. Here is how I work when nobody is grading me.</p>
+        <div class="offclock-grid">
+        <img class="offclock-photo" src="img/viktor-office.jpg" width="800" height="1200" alt="Viktor Vasilev standing in an office, arms crossed" loading="lazy">
+        <div>
         <div class="stories">
           <article class="story">
             <h4>Part-time jobs, full effort</h4>
@@ -734,6 +740,8 @@ p{text-wrap:pretty}
           </article>
         </div>
         <p class="talk"><span>Ask me about</span> calisthenics, running, the gym, nutrition, psychology, self-development and business development.</p>
+        </div>
+        </div>
       </div>
       <figure class="quote">
           <blockquote>Determined, persistently pursuing set goals, doesn't give up. Finishes started endeavors. Honest, keeps his word. Skilled in handling stressful and demanding situations… making appropriate assessments, and being supportive, positive, and optimistic.</blockquote>
