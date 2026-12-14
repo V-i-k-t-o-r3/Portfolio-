@@ -383,6 +383,14 @@ p{text-wrap:pretty}
 .foot a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 
 /* ---------- Responsive ---------- */
+/* Brief: keep every line on one line where there is room */
+@media (min-width:761px){
+  .brief dd,.brief dd .sub,.proof small{white-space:nowrap}
+}
+@media (min-width:1021px){
+  .hero-grid{grid-template-columns:minmax(0,1fr) auto;gap:clamp(36px,4vw,60px)}
+  .brief{width:max-content}
+}
 @media (max-width:1020px){
   .hero-grid{grid-template-columns:1fr}
   .brief{max-width:620px}
